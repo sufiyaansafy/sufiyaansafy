@@ -1,7 +1,7 @@
 ## Hi, I'm Sufiyaan 👋
 
 Final-year **BSc Information Technology** student at Richfield Graduate Institute of
-Technology, based in Johannesburg — and someone who would rather ship something than
+Technology, based in Johannesburg and someone who would rather ship something than
 read about shipping it.
 
 I'm open to **graduate programmes, internships and junior developer roles**.
